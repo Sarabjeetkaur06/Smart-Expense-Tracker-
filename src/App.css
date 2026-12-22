@@ -1,0 +1,260 @@
+/* Main Application */
+
+.app-container {
+    min-height: 100vh;
+    background: #f4f3fa;
+    padding: 25px;
+}
+
+.dashboard {
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+/* Header */
+
+.header {
+    background: linear-gradient(135deg, #6c4ab6, #9875db);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+/* Cards */
+
+.card,
+.total-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+    color: #51358c;
+    margin-top: 0;
+}
+
+/* Total Expenses */
+
+.total-card {
+    grid-column: 1 / -1;
+    background: #6c4ab6;
+    color: white;
+}
+
+.total-card h1 {
+    font-size: 35px;
+    margin-bottom: 0;
+}
+
+/* Forms */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 600;
+    color: #444;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #9875db;
+    border-color: #9875db;
+}
+
+/* Buttons */
+
+button {
+    background: #6c4ab6;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #51358c;
+}
+
+/* Expense List */
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    gap: 15px;
+}
+
+.expense-item h3 {
+    margin: 5px 0;
+}
+
+.expense-item p {
+    color: #777;
+    margin: 5px 0;
+}
+
+.expense-actions {
+    text-align: right;
+}
+
+.delete-btn {
+    background: #e74c3c;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+}
+
+.empty-message {
+    color: #888;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Categories */
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.category-tag {
+    background: #eee7fa;
+    color: #51358c;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Budgets */
+
+.budget-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.budget-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.budget-input input {
+    flex: 1;
+    min-width: 0;
+}
+
+.progress-container {
+    height: 12px;
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #7952c7;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.remaining {
+    color: #218838;
+    font-weight: bold;
+}
+
+.over-budget {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+
+    .app-container {
+        padding: 12px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .card,
+    .total-card {
+        padding: 18px;
+    }
+
+    .expense-item {
+        flex-wrap: wrap;
+    }
+
+    .budget-input {
+        flex-wrap: wrap;
+    }
+
+    .budget-input button {
+        width: 100%;
+    }
+}
